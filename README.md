@@ -47,6 +47,6 @@ Open http://localhost:8501. The first run downloads the emotion model, which tak
 
 ## Limitations and next steps
 
-- The app calls the `gemini-pro` model name, which Google has since retired; update the model name in `app.py` to a current Gemini model before running.
+- The app calls the older `gemini-pro` model name. If that model is no longer available, change the model name in `app.py` to a current Gemini model.
 - Voice input and output use the machine's own microphone and speakers, so they work when run locally and not on a hosted deployment.
 - Replies are generated text and can be wrong or unhelpful. Adding crisis-keyword detection that surfaces helpline information is the most important next step.
